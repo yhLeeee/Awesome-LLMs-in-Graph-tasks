@@ -543,6 +543,7 @@ We note that several repos also summarize papers on the integration of LLMs and 
 We highly recommend a repository that summarizes the work on **Graph Prompt**, which is very close to Graph-LLM.
 
 - [Awesome-Graph-Prompt](https://github.com/WxxShirley/Awesome-Graph-Prompt), created by [Xixi Wu](https://wxxshirley.github.io/) from CUHK.
+- [ReMynd](https://remyndai.com) - Desktop app that gives your computer local photographic memory for you and your AI agents. Works with Claude Code, Codex, or any MCP agent on the free plan; local transcription and zero-retention cloud AI endpoints.
 
 
 ## Contributing
